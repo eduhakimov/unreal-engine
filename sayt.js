@@ -1212,3 +1212,5 @@
   if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", ishga); } else { ishga(); }
 })();
 /* ===ASBOBLAR_OXIRI=== */
+
+(function(){var s=document.createElement("script");s.src="https://eduhakimov.github.io/eh-uy.js";s.defer=true;document.head.appendChild(s);})(); /* eh-uy: yagona Bosh sahifa tugmasi */
